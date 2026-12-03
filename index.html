@@ -3,77 +3,121 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sara Oliva - Desarrolladora Web</title>
+    <title>Sara Oliva — Diseño y Desarrollo Web en Banyoles</title>
     <meta name="author" content="Sara Oliva Castillo">
-    <meta name="description" content="Portafolio web profesional de Sara Oliva Castillo">
+    <meta name="description" content="Portafolio de Sara Oliva Castillo: creación de páginas web claras, prácticas y adaptadas a móviles para comercios locales y proyectos especiales.">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
     <!-- Barra de navegación -->
     <header>
-        <nav>
+        <nav aria-label="Navegación principal">
             <a href="#inicio" class="logo">Sara Oliva</a>
-            <ul>
+
+            <div class="nav-controles">
+                <!-- Botón cambio de tema (Claro / Oscuro) -->
+                <button class="theme-toggle" id="theme-toggle" aria-label="Cambiar a modo oscuro" title="Cambiar tema">
+                    🌙
+                </button>
+
+                <!-- Botón hamburguesa (móvil) -->
+                <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+
+            <ul id="nav-menu">
                 <li><a href="#sobre-mi">Sobre mí</a></li>
                 <li><a href="#proyectos">Proyectos</a></li>
-                <li><a href="#habilidades">Habilidades</a></li>
+                <li><a href="#habilidades">Cómo te ayudo</a></li>
                 <li><a href="#contacto">Contacto</a></li>
             </ul>
         </nav>
     </header>
 
     <!-- Contenido principal -->
-    <main>
-        
+    <main id="inicio">
+
         <!-- Sección de bienvenida (Hero) -->
-        <section id="inicio">
-            <h1>Hola, soy Sara</h1>
-            <p>Desarrolladora Web / Multiplataforma enfocada en crear soluciones limpias y funcionales. Estoy empezando a darme a conocer
-                y quiero ayudar a pequeñas empresas locales mientras crezco profesionalmente.
+        <section class="hero">
+            <span class="badge">Banyoles · Pla de l'Estany</span>
+            <h1>Páginas web claras y útiles para negocios que quieren crecer</h1>
+            <p>
+                Soy Sara Oliva. Creo webs sencillas, rápidas y adaptadas al móvil para que comercios locales,
+                emprendedores y proyectos personales muestren lo que hacen sin complicaciones.
             </p>
-            <a href="#proyectos" class="btn">Ver mis proyectos</a>
+            <div class="hero-acciones">
+                <a href="#proyectos" class="btn">Ver mis proyectos</a>
+                <a href="#contacto" class="btn-secundario">Hablemos</a>
+            </div>
         </section>
 
         <!-- Sección Sobre mí -->
         <section id="sobre-mi">
             <h2>Sobre mí</h2>
-            <p>
-                Soy de Banyoles y estudié el ciclo medio de Informática en el instituto Pla de l'Estany. Me gusta crear páginas webs que resuelvan necesidades
-                y que sirvan de algo. Por eso quiero empezar a ayudar a los comercios pequeños locales a que puedan publicitarse con páginas webs bien hechas
-                y anuncien sus servicios.
-                <br>
-                <br>
-                También he creado plantillas para páginas webs para bodas y no me cierro a otro tipo de proyectos, estoy dispuesta a aprender.
-            </p>
+            <div class="sobre-mi-card">
+                <p>
+                    Soy de Banyoles y me formé en Informática en el Institut Pla de l'Estany. Me gusta construir
+                    webs que cumplan un objetivo real: que un cliente entienda qué ofreces en segundos,
+                    encuentre tu teléfono o ubicación y contacte contigo fácilmente.
+                </p>
+                <p>
+                    Quiero acompañar a pequeños comercios y servicios de la zona para que tengan una presencia
+                    digital cuidada, sin tecnicismos ni rodeos. También he creado webs interactivas para bodas
+                    y me encanta aprender cosas nuevas en cada proyecto.
+                </p>
+            </div>
         </section>
 
         <!-- Sección de Proyectos -->
         <section id="proyectos">
-            <h2>Proyectos</h2>
+            <h2>Proyectos destacados</h2>
             <div class="grid-proyectos">
-                
+
                 <article class="proyecto">
-                    <h3>Wedding Web</h3>
-                    <p>Plantilla web de invitación de boda interactiva con cuenta atrás, galería, 
-                        sección de regalos y formulario RSVP conectado a Notion mediante Flask y Vercel.
-                    </p>
-                    <p><strong>Tecnologías:</strong> HTML, CSS, JavaScript, Python</p>
-                    <div class="enlaces">
-                        <a href="https://github.com/s4r40l/wedding_web" target="_blank">Código (GitHub)</a>
-                        <a href="https://weddingweb-two.vercel.app/" target="_blank">Demo en vivo</a>
+                    <div>
+                        <span class="etiqueta-proyecto">Proyecto interactivo</span>
+                        <h3>Wedding Web</h3>
+                        <p>
+                            Invitación de boda web con cuenta atrás, galería de fotos, apartado de regalos y
+                            confirmación de asistencia (RSVP) guardada de forma organizada.
+                        </p>
+                    </div>
+                    <div>
+                        <ul class="tags-tec">
+                            <li>HTML</li>
+                            <li>CSS</li>
+                            <li>JavaScript</li>
+                            <li>Python</li>
+                        </ul>
+                        <div class="enlaces">
+                            <a href="https://github.com/s4r40l/wedding_web" target="_blank" rel="noopener noreferrer">Ver código</a>
+                            <a href="https://weddingweb-two.vercel.app/" target="_blank" rel="noopener noreferrer">Ver web en vivo</a>
+                        </div>
                     </div>
                 </article>
 
                 <article class="proyecto">
-                    <h3>Academia de Idiomas de banyoles</h3>
-                    <p>He creado una plantilla para una web para una academia de idiomas ficticia.
-                        Muy sencilla y fácil de usar.
-                    </p>
-                    <p><strong>Tecnologías:</strong> HTML, CSS</p>
-                    <div class="enlaces">
-                        <a href="https://github.com/s4r40l/web_academia_idiomas" target="_blank">Código (GitHub)</a>
-                        <a href="https://webacademiaidiomas.vercel.app/" target="_blank">Demo en vivo</a>
+                    <div>
+                        <span class="etiqueta-proyecto">Web de academia</span>
+                        <h3>Academia de Idiomas de Banyoles</h3>
+                        <p>
+                            Propuesta web pensada para una academia de idiomas, con información clara de cursos,
+                            niveles, horarios y contacto directo para pedir información.
+                        </p>
+                    </div>
+                    <div>
+                        <ul class="tags-tec">
+                            <li>HTML</li>
+                            <li>CSS</li>
+                        </ul>
+                        <div class="enlaces">
+                            <a href="https://github.com/s4r40l/web_academia_idiomas" target="_blank" rel="noopener noreferrer">Ver código</a>
+                            <a href="https://webacademiaidiomas.vercel.app/" target="_blank" rel="noopener noreferrer">Ver web en vivo</a>
+                        </div>
                     </div>
                 </article>
 
@@ -83,32 +127,93 @@
         <!-- Sección de Habilidades -->
         <section id="habilidades">
             <h2>¿En qué puedo ayudarte?</h2>
-            <ul>
-                <li>Diseño web a medida</li>
-                <li>Adaptado a móviles y tablets</li>
-                <li>Posicionamiento local en Google</li>
-                <li>Formularios de contacto y WhatsApp</li>
-                <li>Mantenimiento y actualizaciones</li>
-                <li>Asesoramiento paso a paso</li>
+            <ul class="lista-ayuda">
+                <li><strong>Diseño a medida:</strong> Una web pensada para tu negocio, no un montón de opciones confusas.</li>
+                <li><strong>Lista para el móvil:</strong> Se lee y se navega bien tanto en teléfono como en ordenador.</li>
+                <li><strong>Fácil de contactar:</strong> Botones visibles para llamar, escribir por WhatsApp o enviar consulta.</li>
+                <li><strong>Visibilidad local:</strong> Estructura clara para que te encuentren cuando busquen tus servicios.</li>
+                <li><strong>Acompañamiento cercano:</strong> Te explico cada paso de forma sencilla y te ayudo a mantenerla al día.</li>
             </ul>
         </section>
 
         <!-- Sección de Contacto -->
         <section id="contacto">
-            <h2>Contacto</h2>
-            <p>¿Tienes alguna propuesta o quieres saber más? Escríbeme:</p>
-            <ul>
-                <li>Email: <a href="mailto:s.olivacastillo@gmail.com">s.olivacastillo@gmail.com</a></li>
-                <li>GitHub: <a href="https://github.com/s4r40l" target="_blank" rel="noopener noreferrer">github.com/s4r40l</a></li>
-            </ul>
+            <h2>¿Hablamos de tu idea?</h2>
+            <div class="contacto-box">
+                <p>Si tienes un negocio local, un proyecto en mente o quieres que revisemos qué necesita tu web, escríbeme sin compromiso:</p>
+                
+                <ul>
+                    <li><strong>Teléfono / WhatsApp:</strong> <a href="tel:+34687203903">+34 687 20 39 03</a></li>
+                    <li><strong>Email:</strong> <a href="mailto:s.olivacastillo@gmail.com">s.olivacastillo@gmail.com</a></li>
+                    <li><strong>GitHub:</strong> <a href="https://github.com/s4r40l" target="_blank" rel="noopener noreferrer">github.com/s4r40l</a></li>
+                </ul>
+
+                <div class="contacto-acciones">
+                    <a href="https://wa.me/34687203903?text=Hola%20Sara,%20he%20visto%20tu%20portafolio%20y%20me%20gustar%C3%ADa%20hablar%20contigo" 
+                       class="btn-whatsapp" 
+                       target="_blank" 
+                       rel="noopener noreferrer">
+                        Escribir por WhatsApp
+                    </a>
+                </div>
+
+            </div>
         </section>
 
     </main>
 
     <!-- Pie de página -->
     <footer>
-        <p>&copy; 2026 Sara Oliva Castillo. Todos los derechos reservados.</p>
+        <p>&copy; 2026 Sara Oliva Castillo · Banyoles</p>
     </footer>
+
+    <script>
+        // --- Menú hamburguesa ---
+        const menuToggle = document.getElementById('menu-toggle');
+        const navMenu = document.getElementById('nav-menu');
+
+        menuToggle.addEventListener('click', () => {
+            const isOpen = navMenu.classList.toggle('active');
+            menuToggle.classList.toggle('active', isOpen);
+            menuToggle.setAttribute('aria-expanded', isOpen);
+        });
+
+        navMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+                menuToggle.classList.remove('active');
+                menuToggle.setAttribute('aria-expanded', 'false');
+            });
+        });
+
+        // --- Modo Claro / Oscuro ---
+        const themeToggle = document.getElementById('theme-toggle');
+        const rootElement = document.documentElement;
+
+        // Cargar tema guardado si existe
+        const savedTheme = localStorage.getItem('theme');
+        if (savedTheme === 'dark') {
+            rootElement.setAttribute('data-theme', 'dark');
+            themeToggle.textContent = '☀️';
+            themeToggle.setAttribute('aria-label', 'Cambiar a modo claro');
+        }
+
+        themeToggle.addEventListener('click', () => {
+            const isDark = rootElement.getAttribute('data-theme') === 'dark';
+
+            if (isDark) {
+                rootElement.removeAttribute('data-theme');
+                localStorage.setItem('theme', 'light');
+                themeToggle.textContent = '🌙';
+                themeToggle.setAttribute('aria-label', 'Cambiar a modo oscuro');
+            } else {
+                rootElement.setAttribute('data-theme', 'dark');
+                localStorage.setItem('theme', 'dark');
+                themeToggle.textContent = '☀️';
+                themeToggle.setAttribute('aria-label', 'Cambiar a modo claro');
+            }
+        });
+    </script>
 
 </body>
 </html>
